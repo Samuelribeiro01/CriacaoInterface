@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.SubScene?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Region?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="337.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ImageView fitHeight="365.0" fitWidth="600.0" layoutX="-1.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../../../Users/Aluno_Manha/Downloads/bmw-m4-gt3-6k.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="318.0" layoutX="41.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../../../Users/Aluno_Manha/Downloads/62066b1bd7b91b0004122600.png" />
+         </image>
+      </ImageView>
+      <SubScene height="102.0" layoutX="150.0" layoutY="1.0" opacity="0.45" width="422.0">
+        <root>
+          <Region />
+        </root>
+      </SubScene>
+      <Button layoutX="178.0" layoutY="14.0" mnemonicParsing="false" opacity="0.9" prefHeight="25.0" prefWidth="132.0" text="Cadastro de clientes" />
+      <Button layoutX="178.0" layoutY="71.0" mnemonicParsing="false" opacity="0.9" text="Cadastro de produtos" />
+      <Button layoutX="332.0" layoutY="14.0" mnemonicParsing="false" opacity="0.9" prefHeight="25.0" prefWidth="132.0" text="Nova venda" />
+      <Button layoutX="332.0" layoutY="71.0" mnemonicParsing="false" opacity="0.9" prefHeight="25.0" prefWidth="132.0" text="Relatórios" />
+      <Button layoutX="494.0" layoutY="39.0" mnemonicParsing="false" opacity="0.9" prefHeight="25.0" prefWidth="67.0" text="Sair" />
+   </children>
+</AnchorPane>
